@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIKKE 剧情补课 · 精编通读版（主线00–50 + 关联活动）</title>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+  <div id="app-shell">
+    <aside id="sidebar">
+      <div class="brand">
+        <div class="brand-kicker">GODDESS OF VICTORY · STORY CATCH-UP</div>
+        <div class="brand-title">NIKKE 剧情补课</div>
+        <div class="brand-sub">主线 00–50 全贯穿 · 关联活动分级穿插</div>
+      </div>
+      <div class="side-progress">
+        <div class="side-progress-row"><span>阅读进度</span><span id="progress-text">0 / 75</span></div>
+        <div class="bar-track"><div id="progress-bar" class="bar-fill"></div></div>
+      </div>
+      <div class="side-quick">
+        <button class="side-nav-btn" id="btn-home">导读与穿插总表</button>
+        <button class="side-nav-btn" id="btn-persons">人物关系与图鉴</button>
+      </div>
+      <div class="side-filter">
+        <input type="search" id="spine-search" placeholder="搜索章节 / 活动名…" autocomplete="off">
+      </div>
+      <div class="spine-filter-tabs">
+        <button class="sft active" data-sfilter="all">全部顺序</button>
+        <button class="sft" data-sfilter="main">主线</button>
+        <button class="sft" data-sfilter="event">活动/番外</button>
+      </div>
+      <nav id="spine-list" aria-label="剧情目录"></nav>
+      <div class="side-foot">纯本地离线运行 · 图片与文本已内置</div>
+    </aside>
+
+    <div id="main-wrap">
+      <header id="topbar">
+        <button id="drawer-btn" class="icon-btn" title="展开目录">目录</button>
+        <div id="topbar-crumb" class="crumb">导读与穿插总表</div>
+        <div class="top-actions">
+          <button id="toggle-mode" class="pill-btn" title="切换精简正文与原台词显示">模式：串讲+原台词</button>
+          <button id="toggle-spoiler" class="pill-btn" title="开启后人物真身/别名按已读进度解锁">防剧透：开</button>
+          <button id="font-dec" class="pill-btn small" title="减小字号">A-</button>
+          <button id="font-inc" class="pill-btn small" title="增大字号">A+</button>
+          <button id="toggle-theme" class="pill-btn small" title="切换深色/纸白主题">纸白</button>
+        </div>
+      </header>
+      <div id="content-grid">
+        <main id="main-content"></main>
+        <aside id="stage-rail">
+          <div class="stage-rail-box">
+            <div class="stage-rail-head">CURRENT SPEAKER · 当前立绘</div>
+            <div id="stage-portrait-wrap" class="stage-portrait-wrap"></div>
+            <div id="stage-info" class="stage-info"></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-overlay" class="modal-overlay" style="display:none">
+    <div id="modal-box" class="modal-box" role="dialog" aria-modal="true"></div>
+  </div>
+  <div id="lightbox" class="lightbox" style="display:none"><img id="lightbox-img" alt="CG 大图"></div>
+
+  <script src="data/meta.js"></script>
+  <script src="data/persons.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+[
+  {
+    "group": "外部 IP 联动活动",
+    "items": [
+      "BULLET X CHAINSAW（链锯人）",
+      "OUTER AUTOMATA（尼尔：自动人形）",
+      "Re:CIPE FOR YOU（Re:从零开始的异世界生活）",
+      "YOU CAN (NOT) EVADE / SECOND QUEST（新世纪福音战士，两次联动）",
+      "REBORN EVIL（生化危机）",
+      "MEMORIES TELLER（剑星/Stellar Blade）",
+      "LIE CAUSE RECOIL（莉可丽丝）",
+      "PERSONA ON FRONTLINE（女神异闻录）"
+    ],
+    "why": "跨界联动角色与主线世界观互不影响，跳过不会漏掉任何主线伏笔或人物关系。"
+  },
+  {
+    "group": "好感度 / 珍藏品 / 皮肤剧情 / 愚人节",
+    "items": [
+      "好感度剧情 200 条（bond）",
+      "珍藏品剧情（album-5 开头）",
+      "皮肤专属剧情",
+      "愚人节短篇与“雪地绿洲”活动房间/重复对话等 extra-* 条目",
+      "测试与占位条目（EXTRA EVENT ANI TEST 等）"
+    ],
+    "why": "属于角色个人向或娱乐玩法内容。个别好感度虽补充人物性格，但不含理解主线因果必需的剧情。"
+  },
+  {
+    "group": "纯日常 / 部队单元剧活动",
+    "items": [
+      "HIGHTECH TOY（墨提斯日常）",
+      "MIRACLE SNOW（N102/露菲圣诞篇，N102不在主线登场）",
+      "BRAND NEW YEAR",
+      "MAID IN VALENTINE / PERFECT MAID / FATAL MAID 等女仆日常",
+      "BOW-WOW PARADISE / NYA NYA PARADISE / LION HEART / SECRET GARDEN 等动物与园艺日常",
+      "CHERRY BLOSSOM / QUEEN'S ORDER（黑道女王部队日常，主线22–23章内已有牡丹与樱花主线描写）",
+      "BUNNY X 777 / GOLDEN COIN RUSH / JINX PLAYER / COINS IN RUSH / COIN RUSH SHOWDOWN（金币之战赌场系列）",
+      "BLUEWATER ISLAND / NYA NYA 夏日 / SEA, YOU, AGAIN / BEAUTY FULL SHOT 等泳装夏日篇",
+      "SCHOOL OF LOCK / JUVENILE DAYS / COLORLESS / DAZZLING CUPID（学院日常）",
+      "A.C.P.U.! FREEZE! / A.C.P.U.! HO HO HOLD IT!（警察部队日常）",
+      "ALONE SURVIVOR / NEVERLAND（无极限部队生存/圣诞篇，鲁德米拉与爱丽丝在主线05–07章已有完整交代）",
+      "Re: 之外的 ONE MORE TIME / CLAY, MORE!（倒带部队）",
+      "LIFE AGAIN / ROMANTIC VALENTINE（健身/情人节日常）",
+      "ICE DRAGON SAGA（吉萝婷幻想RPG外传）",
+      "FOR REST / GLORY 之外的植物/工具部队短篇",
+      "GO! NINJA THIEF!（德尔塔忍者篇）",
+      "BLANK TICKET / TERMINUS TICKET（无限轨道列车短篇）",
+      "2X2 LOVE（多分支恋爱冒险长篇）",
+      "B-SIDE IDOL / BITTER SPICE（敏特与普莉卡偶像短篇——二人主线38–42章自有完整剧情）",
+      "LITTLE WITCH TRICK / SKY ON THE ROCK（万圣节/单人短篇）"
+    ],
+    "why": "以部队搞笑日常、节日福利或特定小游戏玩法为主，与主线战争、异端者、女神部队和莱彻女王的因果链基本独立。"
+  },
+  {
+    "group": "与主线交点较小的现代支线活动",
+    "items": [
+      "NO CALLER ID（第2章后的地面电话都市传说悬疑短篇，独立怪谈）",
+      "L.T.K -LICENSE TO KILL- / KILL THE LORD / LORD FOR JUSTICE（D 与 K 的杀手任务剧，二人主线仅14章少量出场）",
+      "BOOMS DAY / D.ARK HERO / BOOM! THE GHOST! / SIN EDITOR（伊莱格、特罗尼、阿尔卡娜等支线喜剧）",
+      "ARCANE ARCHIVE（阿尔卡娜卡牌怪盗支线）",
+      "NEW FLAVOR / TRUE FLAVOR（布蕾德与克劳斯特美食日常）",
+      "OVER THE HORIZON（索拉/西埃洛超地平线部队介绍；思凯在主线47–50章仅少量出场且有自我介绍）",
+      "GOOD WORLD（白鹤/莎拉等原创支线角色，未进入主线说话人列表）",
+      "ARK RANGER（方舟黑色游侠特摄英雄剧，与主线英雄主题平行但独立）"
+    ],
+    "why": "登场主力几乎不参与主线后续冲突，或主线登场时已自带身份说明，跳过不影响理解主线。"
+  }
+]

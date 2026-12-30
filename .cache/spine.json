@@ -1,0 +1,1235 @@
+[
+  {
+    "id": "m00",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 00 章",
+    "title": "第0章 坠落",
+    "fullTitle": "第 00 章 坠落",
+    "sourceIds": [
+      "timeline-1000"
+    ],
+    "order": 10,
+    "mainCh": 0,
+    "placeAfterMain": 0,
+    "seq": 0,
+    "num": 1
+  },
+  {
+    "id": "m01",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 01 章",
+    "title": "第1章 侵蚀",
+    "fullTitle": "第 01 章 侵蚀",
+    "sourceIds": [
+      "timeline-1001"
+    ],
+    "order": 20,
+    "mainCh": 1,
+    "placeAfterMain": 1,
+    "seq": 1,
+    "num": 2
+  },
+  {
+    "id": "m02",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 02 章",
+    "title": "第2章 认知",
+    "fullTitle": "第 02 章 认知",
+    "sourceIds": [
+      "timeline-1002"
+    ],
+    "order": 30,
+    "mainCh": 2,
+    "placeAfterMain": 2,
+    "seq": 2,
+    "num": 3
+  },
+  {
+    "id": "m03",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 03 章",
+    "title": "第3章 感知",
+    "fullTitle": "第 03 章 感知",
+    "sourceIds": [
+      "timeline-1003"
+    ],
+    "order": 50,
+    "mainCh": 3,
+    "placeAfterMain": 3,
+    "seq": 3,
+    "num": 4
+  },
+  {
+    "id": "m04",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 04 章",
+    "title": "第4章 献花",
+    "fullTitle": "第 04 章 献花",
+    "sourceIds": [
+      "timeline-1004"
+    ],
+    "order": 60,
+    "mainCh": 4,
+    "placeAfterMain": 4,
+    "seq": 4,
+    "num": 5
+  },
+  {
+    "id": "m05",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 05 章",
+    "title": "第5章 幻象",
+    "fullTitle": "第 05 章 幻象",
+    "sourceIds": [
+      "timeline-1005"
+    ],
+    "order": 90,
+    "mainCh": 5,
+    "placeAfterMain": 5,
+    "seq": 5,
+    "num": 6
+  },
+  {
+    "id": "m06",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 06 章",
+    "title": "第6章 朝拜",
+    "fullTitle": "第 06 章 朝拜",
+    "sourceIds": [
+      "timeline-1006"
+    ],
+    "order": 110,
+    "mainCh": 6,
+    "placeAfterMain": 6,
+    "seq": 6,
+    "num": 7
+  },
+  {
+    "id": "m07",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 07 章",
+    "title": "第7章 重逢",
+    "fullTitle": "第 07 章 重逢",
+    "sourceIds": [
+      "timeline-1007"
+    ],
+    "order": 130,
+    "mainCh": 7,
+    "placeAfterMain": 7,
+    "seq": 7,
+    "num": 8
+  },
+  {
+    "id": "m08",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 08 章",
+    "title": "第8章 矛盾",
+    "fullTitle": "第 08 章 矛盾",
+    "sourceIds": [
+      "timeline-1008"
+    ],
+    "order": 150,
+    "mainCh": 8,
+    "placeAfterMain": 8,
+    "seq": 8,
+    "num": 9
+  },
+  {
+    "id": "m09",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 09 章",
+    "title": "第9章 秘密",
+    "fullTitle": "第 09 章 秘密",
+    "sourceIds": [
+      "timeline-1009"
+    ],
+    "order": 160,
+    "mainCh": 9,
+    "placeAfterMain": 9,
+    "seq": 9,
+    "num": 10
+  },
+  {
+    "id": "m10",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 10 章",
+    "title": "第10章 同伴",
+    "fullTitle": "第 10 章 同伴",
+    "sourceIds": [
+      "timeline-1010"
+    ],
+    "order": 170,
+    "mainCh": 10,
+    "placeAfterMain": 10,
+    "seq": 10,
+    "num": 11
+  },
+  {
+    "id": "m11",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 11 章",
+    "title": "第11章 最强",
+    "fullTitle": "第 11 章 最强",
+    "sourceIds": [
+      "timeline-1011"
+    ],
+    "order": 180,
+    "mainCh": 11,
+    "placeAfterMain": 11,
+    "seq": 11,
+    "num": 12
+  },
+  {
+    "id": "m12",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 12 章",
+    "title": "第12章 故乡",
+    "fullTitle": "第 12 章 故乡",
+    "sourceIds": [
+      "timeline-1012"
+    ],
+    "order": 190,
+    "mainCh": 12,
+    "placeAfterMain": 12,
+    "seq": 12,
+    "num": 13
+  },
+  {
+    "id": "m13",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 13 章",
+    "title": "第13章 回归",
+    "fullTitle": "第 13 章 回归",
+    "sourceIds": [
+      "timeline-1013"
+    ],
+    "order": 200,
+    "mainCh": 13,
+    "placeAfterMain": 13,
+    "seq": 13,
+    "num": 14
+  },
+  {
+    "id": "m14",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 14 章",
+    "title": "第14章 旅行",
+    "fullTitle": "第 14 章 旅行",
+    "sourceIds": [
+      "timeline-1014"
+    ],
+    "order": 210,
+    "mainCh": 14,
+    "placeAfterMain": 14,
+    "seq": 14,
+    "num": 15
+  },
+  {
+    "id": "m15",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 15 章",
+    "title": "第15章 幸运",
+    "fullTitle": "第 15 章 幸运",
+    "sourceIds": [
+      "timeline-1015"
+    ],
+    "order": 220,
+    "mainCh": 15,
+    "placeAfterMain": 15,
+    "seq": 15,
+    "num": 16
+  },
+  {
+    "id": "m16",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 16 章",
+    "title": "第16章 烙印",
+    "fullTitle": "第 16 章 烙印",
+    "sourceIds": [
+      "timeline-1016"
+    ],
+    "order": 230,
+    "mainCh": 16,
+    "placeAfterMain": 16,
+    "seq": 16,
+    "num": 17
+  },
+  {
+    "id": "evb-doutsiders",
+    "kind": "eventB",
+    "tier": 2,
+    "label": "补充精编·外缘区背景",
+    "title": "D-OUTSIDERS",
+    "sourceIds": [
+      "album-1005101"
+    ],
+    "order": 235,
+    "mainCh": null,
+    "placeAfterMain": 16,
+    "reason": "克拉乌与毒蛇在主线16、23–24章大幅活跃，此篇交代她们在外缘区的根基与行事逻辑。",
+    "focus": "外缘区生态、毒蛇/豺狼/克拉乌的立场与性格（对应主线16、23–24、39–40章）。",
+    "seq": 17,
+    "num": 18
+  },
+  {
+    "id": "m17",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 17 章",
+    "title": "第17章 目标",
+    "fullTitle": "第 17 章 目标",
+    "sourceIds": [
+      "timeline-1017"
+    ],
+    "order": 250,
+    "mainCh": 17,
+    "placeAfterMain": 17,
+    "seq": 18,
+    "num": 19
+  },
+  {
+    "id": "m18",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 18 章",
+    "title": "第18章 英雄",
+    "fullTitle": "第 18 章 英雄",
+    "sourceIds": [
+      "timeline-1018"
+    ],
+    "order": 270,
+    "mainCh": 18,
+    "placeAfterMain": 18,
+    "seq": 19,
+    "num": 20
+  },
+  {
+    "id": "m19",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 19 章",
+    "title": "第19章 乐园",
+    "fullTitle": "第 19 章 乐园",
+    "sourceIds": [
+      "timeline-1019"
+    ],
+    "order": 280,
+    "mainCh": 19,
+    "placeAfterMain": 19,
+    "seq": 20,
+    "num": 21
+  },
+  {
+    "id": "m20",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 20 章",
+    "title": "第20章 火龙",
+    "fullTitle": "第 20 章 火龙",
+    "sourceIds": [
+      "timeline-1020"
+    ],
+    "order": 290,
+    "mainCh": 20,
+    "placeAfterMain": 20,
+    "seq": 21,
+    "num": 22
+  },
+  {
+    "id": "ev-overzone",
+    "kind": "eventA",
+    "tier": 1,
+    "label": "半周年大型活动",
+    "title": "OVER ZONE · 记忆与遗忘",
+    "sourceIds": [
+      "timeline-2001",
+      "timeline-2002"
+    ],
+    "order": 305,
+    "mainCh": null,
+    "placeAfterMain": 20,
+    "reason": "桃乐丝与女神部队的过去、皮娜与奥斯华；直接决定主线19–26章伊甸与桃乐丝行为动机。",
+    "focus": null,
+    "seq": 22,
+    "num": 23
+  },
+  {
+    "id": "m21",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 21 章",
+    "title": "第21章 巨鲸",
+    "fullTitle": "第 21 章 巨鲸",
+    "sourceIds": [
+      "timeline-1021"
+    ],
+    "order": 320,
+    "mainCh": 21,
+    "placeAfterMain": 21,
+    "seq": 23,
+    "num": 24
+  },
+  {
+    "id": "m22",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 22 章",
+    "title": "第22章 侵略",
+    "fullTitle": "第 22 章 侵略",
+    "sourceIds": [
+      "timeline-1022"
+    ],
+    "order": 330,
+    "mainCh": 22,
+    "placeAfterMain": 22,
+    "seq": 24,
+    "num": 25
+  },
+  {
+    "id": "m23",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 23 章",
+    "title": "第23章 监狱",
+    "fullTitle": "第 23 章 监狱",
+    "sourceIds": [
+      "timeline-1023"
+    ],
+    "order": 340,
+    "mainCh": 23,
+    "placeAfterMain": 23,
+    "seq": 25,
+    "num": 26
+  },
+  {
+    "id": "m24",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 24 章",
+    "title": "第24章 驱逐",
+    "fullTitle": "第 24 章 驱逐",
+    "sourceIds": [
+      "timeline-1024"
+    ],
+    "order": 350,
+    "mainCh": 24,
+    "placeAfterMain": 24,
+    "seq": 26,
+    "num": 27
+  },
+  {
+    "id": "m25",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 25 章",
+    "title": "第25章 追踪",
+    "fullTitle": "第 25 章 追踪",
+    "sourceIds": [
+      "timeline-1025"
+    ],
+    "order": 360,
+    "mainCh": 25,
+    "placeAfterMain": 25,
+    "seq": 27,
+    "num": 28
+  },
+  {
+    "id": "m26",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 26 章",
+    "title": "第26章 回到故乡",
+    "fullTitle": "第 26 章 回到故乡",
+    "sourceIds": [
+      "timeline-1026"
+    ],
+    "order": 370,
+    "mainCh": 26,
+    "placeAfterMain": 26,
+    "seq": 28,
+    "num": 29
+  },
+  {
+    "id": "ev-redash",
+    "kind": "eventA",
+    "tier": 1,
+    "label": "一周年大型活动",
+    "title": "RED ASH · 不熄之红",
+    "sourceIds": [
+      "timeline-2003",
+      "timeline-2004"
+    ],
+    "order": 385,
+    "mainCh": null,
+    "placeAfterMain": 26,
+    "reason": "官方25–26章同期推出：小红帽、女神部队与莉莉维丝/桃乐丝往事，解释后续玛丽安、拉毗与女神部队关系。",
+    "focus": null,
+    "seq": 29,
+    "num": 30
+  },
+  {
+    "id": "evb-newsword",
+    "kind": "eventB",
+    "tier": 2,
+    "label": "补充精编·红莲前史",
+    "title": "NEW YEAR, NEW SWORD",
+    "sourceIds": [
+      "timeline-2005"
+    ],
+    "order": 400,
+    "mainCh": null,
+    "placeAfterMain": 26,
+    "reason": "补全女神部队核心角色红莲的人类时期与姐妹羁绊。",
+    "focus": "红莲与姐姐蔷花的过去、剑术与信念来源。",
+    "seq": 30,
+    "num": 31
+  },
+  {
+    "id": "evb-dirtybackyard",
+    "kind": "eventB",
+    "tier": 2,
+    "label": "补充精编·地下与外缘区",
+    "title": "DIRTY BACKYARD",
+    "sourceIds": [
+      "timeline-2006"
+    ],
+    "order": 410,
+    "mainCh": null,
+    "placeAfterMain": 26,
+    "reason": "牡丹与樱花在主线22–24章及44章大量登场，此篇补足地下世界与迷雾之穴背景。",
+    "focus": "牡丹、樱花、舒格与迷雾之穴/外缘区势力格局，聚焦与主线22–24、44章相关的主干。",
+    "seq": 31,
+    "num": 32
+  },
+  {
+    "id": "m27",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 27 章",
+    "title": "第27章 探索",
+    "fullTitle": "第 27 章 探索",
+    "sourceIds": [
+      "timeline-1027"
+    ],
+    "order": 430,
+    "mainCh": 27,
+    "placeAfterMain": 27,
+    "seq": 32,
+    "num": 33
+  },
+  {
+    "id": "m28",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 28 章",
+    "title": "第28章 未知",
+    "fullTitle": "第 28 章 未知",
+    "sourceIds": [
+      "timeline-1028"
+    ],
+    "order": 440,
+    "mainCh": 28,
+    "placeAfterMain": 28,
+    "seq": 33,
+    "num": 34
+  },
+  {
+    "id": "evb-secondaffection",
+    "kind": "eventB",
+    "tier": 2,
+    "label": "官方番外 Side Story",
+    "title": "SECOND AFFECTION",
+    "sourceIds": [
+      "timeline-3000"
+    ],
+    "order": 460,
+    "mainCh": null,
+    "placeAfterMain": 28,
+    "reason": "官方番外，卡在第28章与第29章之间，衔接玛丽安线的过渡。",
+    "focus": "白雪公主、红莲、长发公主带着玛丽安行动的过程与玛丽安状态变化。",
+    "seq": 34,
+    "num": 35
+  },
+  {
+    "id": "m29",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 29 章",
+    "title": "第29章 营救",
+    "fullTitle": "第 29 章 营救",
+    "sourceIds": [
+      "timeline-1029"
+    ],
+    "order": 470,
+    "mainCh": 29,
+    "placeAfterMain": 29,
+    "seq": 35,
+    "num": 36
+  },
+  {
+    "id": "m30",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 30 章",
+    "title": "第30章 宝物",
+    "fullTitle": "第 30 章 宝物",
+    "sourceIds": [
+      "timeline-1030"
+    ],
+    "order": 480,
+    "mainCh": 30,
+    "placeAfterMain": 30,
+    "seq": 36,
+    "num": 37
+  },
+  {
+    "id": "ev-lastkingdom",
+    "kind": "eventA",
+    "tier": 1,
+    "label": "1.5周年大型活动",
+    "title": "LAST KINGDOM · 最后王国",
+    "sourceIds": [
+      "timeline-2009",
+      "timeline-2010"
+    ],
+    "order": 495,
+    "mainCh": null,
+    "placeAfterMain": 30,
+    "reason": "皇冠、钟鸣、吉洛、茵迪维利亚与玛丽安线；皇冠/钟鸣见主线25–26章，茵迪维利亚/吉洛贯穿主线后期。",
+    "focus": null,
+    "seq": 37,
+    "num": 38
+  },
+  {
+    "id": "m31",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 31 章",
+    "title": "第31章 魔兽",
+    "fullTitle": "第 31 章 魔兽",
+    "sourceIds": [
+      "timeline-1031"
+    ],
+    "order": 520,
+    "mainCh": 31,
+    "placeAfterMain": 31,
+    "seq": 38,
+    "num": 39
+  },
+  {
+    "id": "m32",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 32 章",
+    "title": "第32章 前进",
+    "fullTitle": "第 32 章 前进",
+    "sourceIds": [
+      "timeline-1032"
+    ],
+    "order": 530,
+    "mainCh": 32,
+    "placeAfterMain": 32,
+    "seq": 39,
+    "num": 40
+  },
+  {
+    "id": "evb-wordless",
+    "kind": "eventB",
+    "tier": 2,
+    "label": "官方番外 Side Story",
+    "title": "WORDLESS",
+    "sourceIds": [
+      "timeline-3001"
+    ],
+    "order": 540,
+    "mainCh": null,
+    "placeAfterMain": 30,
+    "reason": "米哈拉与尤妮在主线23–24章后长期未交代，官方番外补她们的中间经历与玛娜的关系。",
+    "focus": "米哈拉、尤妮、玛娜的处境与彼此关系（接续主线23–24章米哈拉/尤妮线）。",
+    "seq": 40,
+    "num": 41
+  },
+  {
+    "id": "ev-oldtales",
+    "kind": "eventA",
+    "tier": 1,
+    "label": "二周年大型活动",
+    "title": "OLD TALES · 远古故事",
+    "sourceIds": [
+      "timeline-2012",
+      "timeline-2013"
+    ],
+    "order": 555,
+    "mainCh": null,
+    "placeAfterMain": 32,
+    "reason": "灰姑娘、红舞鞋、艾比、汉塞尔与小美人鱼、奥斯华；官方位置卡在第32章与第33章灰姑娘主线爆发之间。",
+    "focus": null,
+    "seq": 41,
+    "num": 42
+  },
+  {
+    "id": "m33",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 33 章",
+    "title": "第33章 冲突",
+    "fullTitle": "第 33 章 冲突",
+    "sourceIds": [
+      "timeline-1033"
+    ],
+    "order": 570,
+    "mainCh": 33,
+    "placeAfterMain": 33,
+    "seq": 42,
+    "num": 43
+  },
+  {
+    "id": "m34",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 34 章",
+    "title": "第34章 继承",
+    "fullTitle": "第 34 章 继承",
+    "sourceIds": [
+      "timeline-1034"
+    ],
+    "order": 580,
+    "mainCh": 34,
+    "placeAfterMain": 34,
+    "seq": 43,
+    "num": 44
+  },
+  {
+    "id": "ev-footstep",
+    "kind": "eventA",
+    "tier": 1,
+    "label": "重点前传活动",
+    "title": "FOOTSTEP, WALK, RUN · 足迹、前行、奔跑",
+    "sourceIds": [
+      "timeline-2014"
+    ],
+    "order": 590,
+    "mainCh": null,
+    "placeAfterMain": 34,
+    "reason": "拉毗与小红帽的过去、英格丽与方舟早期计划；主角拉毗身世主线。",
+    "focus": null,
+    "seq": 44,
+    "num": 45
+  },
+  {
+    "id": "evb-wisdomspring",
+    "kind": "eventB",
+    "tier": 2,
+    "label": "补充精编·玛娜与智恩",
+    "title": "WISDOM SPRING",
+    "sourceIds": [
+      "timeline-2015"
+    ],
+    "order": 610,
+    "mainCh": null,
+    "placeAfterMain": 34,
+    "reason": "玛娜在主线31–34章活跃，智恩在主线41–44章扮演关键角色。",
+    "focus": "只取玛娜、智恩与米西利斯相关的设定/人物主干，纯日常压缩带过。",
+    "seq": 45,
+    "num": 46
+  },
+  {
+    "id": "m35",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 35 章",
+    "title": "第35章 对话",
+    "fullTitle": "第 35 章 对话",
+    "sourceIds": [
+      "timeline-1035"
+    ],
+    "order": 620,
+    "mainCh": 35,
+    "placeAfterMain": 35,
+    "seq": 46,
+    "num": 47
+  },
+  {
+    "id": "m36",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 36 章",
+    "title": "第36章 背叛",
+    "fullTitle": "第 36 章 背叛",
+    "sourceIds": [
+      "timeline-1036"
+    ],
+    "order": 630,
+    "mainCh": 36,
+    "placeAfterMain": 36,
+    "seq": 47,
+    "num": 48
+  },
+  {
+    "id": "evb-mudfish",
+    "kind": "eventB",
+    "tier": 2,
+    "label": "官方番外 Side Story",
+    "title": "MUDFISH · 泥鳅",
+    "sourceIds": [
+      "timeline-3002"
+    ],
+    "order": 660,
+    "mainCh": null,
+    "placeAfterMain": 36,
+    "reason": "紧接在 UNBREAKABLE SPHERE 之前的官方番外，解释利维坦与米哈拉线的关联，为周年大活动打底。",
+    "focus": "利维/利维坦、小美人鱼、米哈拉/尤妮与利维坦力量的来龙去脉。",
+    "seq": 48,
+    "num": 49
+  },
+  {
+    "id": "ev-unbreakable",
+    "kind": "eventA",
+    "tier": 1,
+    "label": "2.5周年大型活动",
+    "title": "UNBREAKABLE SPHERE · 不破之球",
+    "sourceIds": [
+      "timeline-2018",
+      "timeline-2019"
+    ],
+    "order": 675,
+    "mainCh": null,
+    "placeAfterMain": 36,
+    "reason": "米哈拉/尤妮在第23–24章后主线一度消失的后续、利维坦与小美人鱼/莫莉，直接回收主线32–36章伏笔。",
+    "focus": null,
+    "seq": 49,
+    "num": 50
+  },
+  {
+    "id": "m37",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 37 章",
+    "title": "第37章 苦战",
+    "fullTitle": "第 37 章 苦战",
+    "sourceIds": [
+      "timeline-1037"
+    ],
+    "order": 690,
+    "mainCh": 37,
+    "placeAfterMain": 37,
+    "seq": 50,
+    "num": 51
+  },
+  {
+    "id": "m38",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 38 章",
+    "title": "第38章 暴食",
+    "fullTitle": "第 38 章 暴食",
+    "sourceIds": [
+      "timeline-1038"
+    ],
+    "order": 700,
+    "mainCh": 38,
+    "placeAfterMain": 38,
+    "seq": 51,
+    "num": 52
+  },
+  {
+    "id": "m39",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 39 章",
+    "title": "第39章 因子",
+    "fullTitle": "第 39 章 因子",
+    "sourceIds": [
+      "timeline-1039"
+    ],
+    "order": 790,
+    "mainCh": 39,
+    "placeAfterMain": 39,
+    "seq": 52,
+    "num": 53
+  },
+  {
+    "id": "m40",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 40 章",
+    "title": "第40章 选择",
+    "fullTitle": "第 40 章 选择",
+    "sourceIds": [
+      "timeline-1040"
+    ],
+    "order": 800,
+    "mainCh": 40,
+    "placeAfterMain": 40,
+    "seq": 53,
+    "num": 54
+  },
+  {
+    "id": "evb-edenspear",
+    "kind": "eventB",
+    "tier": 2,
+    "label": "官方番外 Side Story",
+    "title": "EDEN SPEAR · 伊甸之枪",
+    "sourceIds": [
+      "timeline-3003"
+    ],
+    "order": 810,
+    "mainCh": null,
+    "placeAfterMain": 40,
+    "reason": "官方番外，卡在第40–41章与女神陨落之间，交代伊甸阵营与莉贝雷利奥动向。",
+    "focus": "约翰、娜由塔、塞西尔、继承者与尼希利斯塔、莉贝雷利奥、玛丽安的行动。",
+    "seq": 54,
+    "num": 55
+  },
+  {
+    "id": "m41",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 41 章",
+    "title": "第41章 诞生",
+    "fullTitle": "第 41 章 诞生",
+    "sourceIds": [
+      "timeline-1050"
+    ],
+    "order": 820,
+    "mainCh": 41,
+    "placeAfterMain": 41,
+    "seq": 55,
+    "num": 56
+  },
+  {
+    "id": "m42",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 42 章",
+    "title": "第42章 独一",
+    "fullTitle": "第 42 章 独一",
+    "sourceIds": [
+      "timeline-1051"
+    ],
+    "order": 830,
+    "mainCh": 42,
+    "placeAfterMain": 42,
+    "seq": 56,
+    "num": 57
+  },
+  {
+    "id": "ev-goddessfall",
+    "kind": "eventA",
+    "tier": 1,
+    "label": "三周年大型活动",
+    "title": "GODDESS FALL · 女神陨落",
+    "sourceIds": [
+      "timeline-2027",
+      "timeline-2028"
+    ],
+    "order": 845,
+    "mainCh": null,
+    "placeAfterMain": 42,
+    "reason": "女王降临伊甸、玛丽安、娜由塔、莉贝雷利奥、魔镜；直接承接主线第43–46章大战。",
+    "focus": null,
+    "seq": 57,
+    "num": 58
+  },
+  {
+    "id": "ev-arkguardian",
+    "kind": "eventA",
+    "tier": 1,
+    "label": "核心前史活动",
+    "title": "ARK GUARDIAN · 方舟守卫者",
+    "sourceIds": [
+      "timeline-2029"
+    ],
+    "order": 860,
+    "mainCh": null,
+    "placeAfterMain": 42,
+    "reason": "莉莉维丝、奥斯华、桃乐丝与女神部队建队/方舟起源补完，交代白雪公主、红莲等人的信念根源。",
+    "focus": null,
+    "seq": 58,
+    "num": 59
+  },
+  {
+    "id": "m43",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 43 章",
+    "title": "第43章 钥匙",
+    "fullTitle": "第 43 章 钥匙",
+    "sourceIds": [
+      "timeline-1052"
+    ],
+    "order": 870,
+    "mainCh": 43,
+    "placeAfterMain": 43,
+    "seq": 59,
+    "num": 60
+  },
+  {
+    "id": "m44",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 44 章",
+    "title": "第44章 行动",
+    "fullTitle": "第 44 章 行动",
+    "sourceIds": [
+      "timeline-1053"
+    ],
+    "order": 880,
+    "mainCh": 44,
+    "placeAfterMain": 44,
+    "seq": 60,
+    "num": 61
+  },
+  {
+    "id": "evb-enterheaven",
+    "kind": "eventB",
+    "tier": 2,
+    "label": "补充精编·E.H.与方舟暗线",
+    "title": "ENTER HEAVEN",
+    "sourceIds": [
+      "timeline-2035"
+    ],
+    "order": 881,
+    "mainCh": null,
+    "placeAfterMain": 44,
+    "reason": "E.H. 在主线39–45章及49–50章频繁登场，此篇揭示她的背景与极乐净土关联。",
+    "focus": "E.H. 的身份与目的、毒蛇/克拉乌/英格丽相关段落。",
+    "seq": 61,
+    "num": 62
+  },
+  {
+    "id": "evb-prettypstar",
+    "kind": "eventB",
+    "tier": 2,
+    "label": "补充精编·马士丁与奥斯华",
+    "title": "PRETTY STAR",
+    "sourceIds": [
+      "timeline-3004"
+    ],
+    "order": 890,
+    "mainCh": null,
+    "placeAfterMain": 44,
+    "reason": "官方番外，交代马士丁/奥斯华旧事与阿妮斯明星之路背景，为 STAR ANIS 铺垫。",
+    "focus": "马士丁记忆中的过去、奥斯华与芙蕾西亚、阿妮斯明星梦与偶像生涯的关联。",
+    "seq": 62,
+    "num": 63
+  },
+  {
+    "id": "m45",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 45 章",
+    "title": "第45章 代价",
+    "fullTitle": "第 45 章 代价",
+    "sourceIds": [
+      "timeline-1054"
+    ],
+    "order": 900,
+    "mainCh": 45,
+    "placeAfterMain": 45,
+    "seq": 63,
+    "num": 64
+  },
+  {
+    "id": "m46",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 46 章",
+    "title": "第46章 新生",
+    "fullTitle": "第 46 章 新生",
+    "sourceIds": [
+      "timeline-1055"
+    ],
+    "order": 910,
+    "mainCh": 46,
+    "placeAfterMain": 46,
+    "seq": 64,
+    "num": 65
+  },
+  {
+    "id": "ev-staranis",
+    "kind": "eventA",
+    "tier": 1,
+    "label": "主角前史活动",
+    "title": "STAR ANIS · 超级巨星阿妮斯",
+    "sourceIds": [
+      "timeline-2037",
+      "timeline-2038"
+    ],
+    "order": 925,
+    "mainCh": null,
+    "placeAfterMain": 46,
+    "reason": "阿妮斯偶像生涯前史、马士丁与汉森，及敏特/普莉卡（主线38–42章出场角色）相关背景。",
+    "focus": null,
+    "seq": 65,
+    "num": 66
+  },
+  {
+    "id": "evb-wavetoyou",
+    "kind": "eventB",
+    "tier": 2,
+    "label": "补充精编·小美人鱼与灰姑娘",
+    "title": "WAVE TO YOU",
+    "sourceIds": [
+      "timeline-2041",
+      "timeline-2042"
+    ],
+    "order": 965,
+    "mainCh": null,
+    "placeAfterMain": 46,
+    "reason": "小美人鱼与灰姑娘在主线41–50章持续登场，此篇补充她们的战后/日常情感线。",
+    "focus": "小美人鱼、灰姑娘、格拉维与玛律恰那互动的情感与设定主干，校园日常压缩。",
+    "seq": 66,
+    "num": 67
+  },
+  {
+    "id": "evb-projectmatis",
+    "kind": "eventB",
+    "tier": 2,
+    "label": "补充精编·米西利斯与墨提斯前史",
+    "title": "PROJECT MATIS",
+    "sourceIds": [
+      "timeline-2043"
+    ],
+    "order": 980,
+    "mainCh": null,
+    "placeAfterMain": 46,
+    "reason": "舒恩贯穿主线全程，智恩在主线41–44章是核心人物，此篇交代两人与墨提斯的源头。",
+    "focus": "舒恩与智恩的关系与过去、拉普拉斯/麦斯威尔/墨提斯计划起源，聚焦舒恩动机与米西利斯高层设定。",
+    "seq": 67,
+    "num": 68
+  },
+  {
+    "id": "m47",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 47 章",
+    "title": "第47章 开战",
+    "fullTitle": "第 47 章 开战",
+    "sourceIds": [
+      "timeline-1056"
+    ],
+    "order": 990,
+    "mainCh": 47,
+    "placeAfterMain": 47,
+    "seq": 68,
+    "num": 69
+  },
+  {
+    "id": "m48",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 48 章",
+    "title": "第48章 重生",
+    "fullTitle": "第 48 章 重生",
+    "sourceIds": [
+      "timeline-1057"
+    ],
+    "order": 1000,
+    "mainCh": 48,
+    "placeAfterMain": 48,
+    "seq": 69,
+    "num": 70
+  },
+  {
+    "id": "evb-villainunion",
+    "kind": "eventB",
+    "tier": 2,
+    "label": "补充精编·比斯特与墨提斯",
+    "title": "GREAT VILLAIN UNION",
+    "sourceIds": [
+      "timeline-2044"
+    ],
+    "order": 1010,
+    "mainCh": null,
+    "placeAfterMain": 48,
+    "reason": "席兹、巴哈姆特、独一在主线37–50章大量出场，此篇补充她们的个性与相互关系。",
+    "focus": "席兹、利维坦、巴哈姆特、独一等比斯特/特殊个体与德雷克、麦斯威尔、灰姑娘的互动及设定信息。",
+    "seq": 70,
+    "num": 71
+  },
+  {
+    "id": "ev-gingerbread",
+    "kind": "eventA",
+    "tier": 1,
+    "label": "旧世代主线后日谈活动",
+    "title": "GINGERBREAD HOUSE · 姜饼屋",
+    "sourceIds": [
+      "timeline-3005"
+    ],
+    "order": 1040,
+    "mainCh": null,
+    "placeAfterMain": 48,
+    "reason": "小美人鱼与汉塞尔、葛丽特、灰姑娘在轨道电梯战后的去向，紧接第48–49章间的前史角色线。",
+    "focus": null,
+    "seq": 71,
+    "num": 72
+  },
+  {
+    "id": "m49",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 49 章",
+    "title": "第49章 决战",
+    "fullTitle": "第 49 章 决战",
+    "sourceIds": [
+      "timeline-1058"
+    ],
+    "order": 1050,
+    "mainCh": 49,
+    "placeAfterMain": 49,
+    "seq": 72,
+    "num": 73
+  },
+  {
+    "id": "m50",
+    "kind": "main",
+    "tier": 0,
+    "label": "主线第 50 章",
+    "title": "第50章 崛起",
+    "fullTitle": "第 50 章 崛起",
+    "sourceIds": [
+      "timeline-1059"
+    ],
+    "order": 1060,
+    "mainCh": 50,
+    "placeAfterMain": 50,
+    "seq": 73,
+    "num": 74
+  },
+  {
+    "id": "ev-marian",
+    "kind": "eventA",
+    "tier": 1,
+    "label": "四周年大型活动",
+    "title": "MARIA-n",
+    "sourceIds": [
+      "timeline-2047",
+      "timeline-2048"
+    ],
+    "order": 1075,
+    "mainCh": null,
+    "placeAfterMain": 50,
+    "reason": "官方与第49–50章同期推出的玛丽安全语音大型活动，完整交代玛丽安与玛丽亚博士/阿尼克的终局线。",
+    "focus": null,
+    "seq": 74,
+    "num": 75
+  }
+]
